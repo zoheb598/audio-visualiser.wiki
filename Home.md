@@ -14,12 +14,12 @@ Everything is done in real time so you can relax and enjoy the animations. If ho
 With processing open, press ctr+r or press the run button located at the top left of the processing application. 
 
 # Things we were proud of
-Changing the four cubes to react to bass took Sibs a lot of research and assistance from me (Zoheb) to get working. After it was functional we still weren't satisfied with it. The problem was it would sometimes go berserk every time the song reached our designated frequency. The fix for this was adding timer in the form of a counting variable. This variable increases by one every time the frequency goes over 44, after the variable reaches a value of five, it enables one of the conditions for the code that calculates the random positions the cubes will move to (the other condition being it reaches as frequency of 44), after doing this, the variable resets to zero and repeats the process.
+Changing the four cubes to react to bass took Sibs a lot of research and assistance from me (Zoheb) to get working. After it was functional we still weren't satisfied with it. The problem was it would sometimes go berserk every time the song reached our designated frequency. The fix for this was adding a timer in the form of a counting variable. This variable increases by one every time the frequency goes over 44, after the variable reaches a value of five, it enables one of the conditions for the code that calculates the random positions the cubes will move to (the other condition being it reaches as frequency of 44), after doing this, the variable resets to zero and repeats the process.
 Before the four cubes reacted to bass however, they randomly moved when the player pressed a button. We're proud that this very complicated code that is the bass cubes, started out very simple but ended up evolving into something beautiful. We are also proud that it took both of our knowledge and hard work in order to get this functional. The way we usually operated was one person worked on one thing, here however we both put the time in to get this working.
 
 # What each member did
 
-Zoheb: Made the cube that rotates in the centre of the screen. Made four cubes that move randomly across when there's keyboard input. Wrote the github wiki, helped fix the four bass cubes and added the background bubbles.
+Zoheb: Made the cube that rotates in the centre of the screen. Made four cubes that move randomly across the screen when there's keyboard input. Wrote the github wiki, helped fix the four bass cubes and added the background bubbles.
 
 Siba: Made the ring/circle that follows the mouse. Added the code for bass and made it functional so the four cubes react to bass instead of keyboard input. Added a smaller cube within the big centre cube that has a different rotation.
 

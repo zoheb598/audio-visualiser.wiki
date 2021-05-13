@@ -1,6 +1,6 @@
 # What is it ?
 It's an audio visualiser, this means it reacts in real-time to the music that's added into the data folder (You have to reference the song name within the program in setup). Below are features the program has.
-* A pulsing cube in the centre of the screen. This cube grow's and shrink's reacting to the music being played. The cube also changes, reacting to different parts of the music with different colours. Lastly, it continuously rotates.
+* A pulsing cube in the centre of the screen. This cube grow's and shrink's reacting to the music being played. The cube also changes, reacting to different parts of the music with different colours. Lastly, it continuously rotates. There is also a smaller cube within it with slightly different settings but ultimately it does the same thing.
 * A circle that follows the mouse. It pulses with the song.
 * Four small cubes located at the top left and bottom right corners, two cubes are in each. The cubes will move around the screen, specifically around the centre of the screen. The two cubes are mirrored to move opposite each other. They move every time there's bass. They rotate and change colour.
 * Bubbles/circles that pulse with the music, they change colour gradually as the fall down the screen.
